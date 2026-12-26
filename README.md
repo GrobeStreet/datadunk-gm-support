@@ -17,7 +17,7 @@ Open More → About and tap "Restore a previous purchase" while signed in to the
 On your iPhone only. Use More → Export my franchise to save a copy as a file.
 
 **Are these real players?**
-No. Players and clubs are fictional. Each player is built from a real stat line, age, height and contract. You can rename anyone with More → Roster editor, and share or load a names file.
+No. Players and clubs are fictional. Player numbers are modeled on public box-score statistics. You can rename anyone with More → Roster editor, and share or load a names file.
 
 **Does the game predict real results?**
 No. The DataDunk metrics are the game's instruments. They explain who is good inside the simulation; they are not predictions about real teams or players.
